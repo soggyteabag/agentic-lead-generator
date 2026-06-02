@@ -1,0 +1,6 @@
+.env
+output/*.csv
+output/salesforce/
+__pycache__/
+*.pyc
+*.pyo

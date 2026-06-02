@@ -1,0 +1,4 @@
+timestamp,name,company,role,email,phone,website,source_url,source_platform,niche_fit_score,size_score,tech_gap_score,contactability_score,total_score,tier,notes,status
+2026-01-15T10:00:00,Alex Rivers,Riverside Coffee Co,Owner,alex@example.com,+440000000001,https://example.com/riverside,https://example.com/listing/1,web,32,25,15,15,87,hot,Example fixture lead — not a real business,NEW
+2026-01-15T10:05:00,Jordan Blake,Maple Lane Studio,Founder,jordan@example.com,,https://example.com/maplelane,https://example.com/listing/2,yelp,30,20,15,8,73,hot,Example fixture lead — not a real business,NEW
+2026-01-15T10:10:00,,Downtown Diner,,info@example.com,+440000000003,,https://example.com/listing/3,web,20,15,15,8,58,warm,Example fixture lead — below default SF threshold,NEW

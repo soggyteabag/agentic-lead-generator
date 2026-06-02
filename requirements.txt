@@ -1,0 +1,7 @@
+# Core (optional Python wrapper — the Claude Code workflow needs nothing installed)
+anthropic
+python-dotenv
+
+# Salesforce output node — only required for a LIVE sync.
+# Dry-run and --export-csv work without it.
+simple-salesforce
